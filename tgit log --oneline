@@ -1,0 +1,13 @@
+[1mdiff --git a/style.css b/style.css[m
+[1mindex 7534c88..d785521 100644[m
+[1m--- a/style.css[m
+[1m+++ b/style.css[m
+[36m@@ -25,7 +25,7 @@[m
+     align-items: flex-start;[m
+   }[m
+   h1{[m
+[31m-    font-size: larger;[m
+[32m+[m[32m    font-size: large;[m
+   }[m
+   .nav-link {[m
+     padding: 12px 16px;[m
